@@ -29,7 +29,7 @@ No Ads, And more.
    git clone [git@github.com:ahmas0064-cloud/Real-Home..git](git@github.com:ahmas0064-cloud/Real-Home..gitt)
 
 ## Warning!
-It is still in its alpha version, so there may be bugs. We tried our best to fix bugs. The full release is expected on December 1, 2026.
+It is still in its alpha version, so there may be bugs. We tried our best to fix bugs. The full release is expected on December 1, 2027.
 
 ## License
 Distributed under the MIT License. See LICENSE for more information.
