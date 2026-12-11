@@ -1,4 +1,4 @@
-# Real Home.
+# AHome.
 
 A lightweight, high-performance **New Tab** Chromiun browser extension built with Manifest V3. Designed for minimalism, speed, and privacy.
 
@@ -33,6 +33,9 @@ It is still in its alpha version, so there may be bugs. We tried our best to fix
 
 ## License
 Distributed under the MIT License. See LICENSE for more information.
+
+## Rebrand
+We change our name to AHome due some advertising issue.
 
 ## Official Website
 visit our web to try the preview!
